@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Netfix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-blue-600 text-white">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Netfix</h1>
+            <ul class="flex space-x-4">
+                <li><a href="index.html" class="hover:underline">Inicio</a></li>
+                <li><a href="services.html" class="hover:underline">Servicios</a></li>
+                <li><a href="about.html" class="hover:underline">Acerca de</a></li>
+                <li><a href="contact.html" class="hover:underline">Contacto</a></li>
+                <li><a href="client.html" class="hover:underline">Portal Cliente</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md">
+            <form id="contactForm">
+                <div class="mb-4">
+                    <label for="name" class="block text-gray-700 font-semibold mb-2">Nombre</label>
+                    <input type="text" id="name" name="name" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 font-semibold mb-2">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <div class="mb-4">
+                    <label for="phone" class="block text-gray-700 font-semibold mb-2">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-4">
+                    <label for="message" class="block text-gray-700 font-semibold mb-2">Mensaje</label>
+                    <textarea id="message" name="message" rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Enviar Mensaje</button>
+            </form>
+        </div>
+        <div class="text-center mt-8">
+            <p class="text-gray-700">Teléfono: <a href="tel:3213639424" class="text-blue-600 hover:underline">3213639424</a></p>
+            <p class="text-gray-700">Correo: <a href="mailto:hdezricardojose@gmail.com" class="text-blue-600 hover:underline">hdezricardojose@gmail.com</a></p>
+            <p class="text-gray-700">Dirección: Carrera 43C #4, Bogotá</p>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p>&copy; 2024 Netfix. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por contactarnos. Te responderemos pronto.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
